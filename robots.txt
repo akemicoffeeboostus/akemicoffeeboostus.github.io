@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akemicoffeeboostus.github.io/sitemap.xml
